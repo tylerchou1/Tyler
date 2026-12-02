@@ -46,7 +46,7 @@ Creates a histogram to visualize the distribution of a numeric vector.
 plot_distribution(mtcars$mpg)
 ```
 
-## S3 Class and Method
+## S3 Class and Method  
 
 The package includes an S3 class called `tyler_summary`, which is returned by `quick_summary()`. It also includes a custom `print.tyler_summary()` method that displays the descriptive statistics with a readable heading.
 

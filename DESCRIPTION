@@ -7,7 +7,7 @@ Description: Provides functions for exploring, summarizing, and
     visualizing datasets. Includes tools for descriptive statistics
     and graphical analysis to support data-driven decision making.
 Depends: R (>= 3.1.2)
-Imports: ggplot2, dplyr
+Imports: ggplot2
 License: MIT + file LICENSE
 Encoding: UTF-8
 LazyData: true

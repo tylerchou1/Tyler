@@ -1,3 +1,4 @@
+utils::globalVariables("value")
 #' Plot a Numeric Distribution
 #'
 #' Creates a histogram of a numeric vector.

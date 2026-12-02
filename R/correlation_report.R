@@ -12,7 +12,7 @@ correlation_report <- function(data) {
 
   numeric_data <- data[sapply(data, is.numeric)]
 
-  result <- cor(numeric_data, use = "complete.obs")
+  result <- stats::cor(numeric_data, use = "complete.obs")
 
   result
 }

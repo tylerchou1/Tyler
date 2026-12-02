@@ -12,8 +12,8 @@ quick_summary <- function(x) {
 
   result <- c(
     mean = mean(x, na.rm = TRUE),
-    median = median(x, na.rm = TRUE),
-    sd = sd(x, na.rm = TRUE),
+    stats::median(x, na.rm = TRUE),
+    stats::sd(x, na.rm = TRUE),
     min = min(x, na.rm = TRUE),
     max = max(x, na.rm = TRUE)
   )
