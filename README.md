@@ -9,7 +9,7 @@ Tyler is an R package I created to make some common data analysis tasks easier. 
 You can install the package from GitHub using:
 
 ```r
-pak::pak("tylerchou1/Tyler")
+pak::pak("tylerchou1/Tyler@master")
 ```
 
 ## Functions
